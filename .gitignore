@@ -1,0 +1,19 @@
+# Noir
+hello_world/target/
+*.proof
+
+# Foundry
+onchain-verification/cache/
+onchain-verification/out/
+onchain-verification/broadcast/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
