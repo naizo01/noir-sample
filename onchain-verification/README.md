@@ -1,66 +1,20 @@
-## Foundry
+# Onchain Verification
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+Noir回路で生成されたSolidity VerifierをテストするFoundryプロジェクトです。
 
-Foundry consists of:
+## 構成
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+- `src/Verifier.sol` - Noir回路から生成されたVerifierコントラクト
+- `test/Verifier.t.sol` - Verifierの証明検証テスト
 
-## Documentation
+## テストの実行
 
-https://book.getfoundry.sh/
-
-## Usage
-
-### Build
-
-```shell
-$ forge build
+```bash
+forge test
 ```
 
-### Test
+## ビルド
 
-```shell
-$ forge test
-```
-
-### Format
-
-```shell
-$ forge fmt
-```
-
-### Gas Snapshots
-
-```shell
-$ forge snapshot
-```
-
-### Anvil
-
-```shell
-$ anvil
-```
-
-### Deploy
-
-```shell
-$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
-
-### Cast
-
-```shell
-$ cast <subcommand>
-```
-
-### Help
-
-```shell
-$ forge --help
-$ anvil --help
-$ cast --help
+```bash
+forge build
 ```
