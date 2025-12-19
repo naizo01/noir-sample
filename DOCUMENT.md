@@ -1,17 +1,10 @@
-> **想定読者**: Circom / zk-SNARK を触ったことがあるが、Noir は未経験の人  
-> **ゴール**: Noir の特徴を理解し、実際に動かせるようになる
 
----
 
 ## TL;DR
 
 - **Noir** は Rust ライクな文法で書けるゼロ知識証明（ZKP）専用言語
 - Circom より高レベルで、暗号の知識がなくても ZK プログラムが書ける
 - Trusted Setup 不要で、セットアップの信頼リスクがない
-
-この記事は [Web3 Advent Calendar 2025](https://qiita.com/advent-calendar/2025/web3) の19日目の記事です。
-
-https://qiita.com/advent-calendar/2025/web3
 
 ---
 
@@ -494,18 +487,3 @@ https://github.com/naizo01/noir-sample
 - [Awesome Noir](https://github.com/noir-lang/awesome-noir)
 - [Aztec Network - Noir](https://aztec.network/noir)
 
----
-
-## おわりに
-
-最後までお読みいただきありがとうございます。
-改めまして、naizo と申します。普段はブロックチェーン周りの開発をしています。
-
-Noir のような開発者フレンドリーなツールの登場により、より多くのエンジニアが ZK アプリケーション開発に参入できるようになっています。
-
-この記事が皆さんにとって、Noir を使った ZK 開発に挑戦するきっかけになれば幸いです。
-質問やフィードバックなどありましたら、コメントや SNS などでお気軽にご連絡ください。
-
-https://x.com/naizo_eth
-
-https://zenn.dev/naizo01
